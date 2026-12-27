@@ -159,7 +159,7 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
             val tv = TextView(this).apply {
                 text = pal.shortLabel
                 textSize = 13f
-                isFakeBoldText = true
+                paint.isFakeBoldText = true
                 gravity = Gravity.CENTER
                 setPadding((14 * dp).toInt(), (9 * dp).toInt(), (14 * dp).toInt(), (9 * dp).toInt())
                 setTextColor(if (active) Color.rgb(14, 20, 32) else Color.rgb(226, 234, 248))
@@ -191,7 +191,7 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
             val tv = TextView(this).apply {
                 text = label
                 textSize = 13f
-                isFakeBoldText = true
+                paint.isFakeBoldText = true
                 gravity = Gravity.CENTER
                 setPadding((10 * dp).toInt(), (9 * dp).toInt(), (10 * dp).toInt(), (9 * dp).toInt())
                 setTextColor(if (active) Color.rgb(10, 16, 28) else Color.rgb(214, 224, 240))
