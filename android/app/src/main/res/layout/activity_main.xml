@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Brand Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🐾 3D 胖猫桌面宠物"
+                android:textColor="@color/ink"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_btn_cyan"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="赛拉 SYRA · v1.0"
+                android:textColor="@color/cyan"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Interactive 3D Cat Playground Stage -->
+        <com.syra.catcursor.CatPlaygroundView
+            android:id="@+id/cat_playground"
+            android:layout_width="match_parent"
+            android:layout_height="265dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Quick Interactive Action Bar -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_swat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="🐾 扑打"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_purr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="💛 呼噜"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_roll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="🎡 翻滚"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_dizzy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="💫 晕倒"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_nap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="💤 打盹"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_meow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="🔊 喵叫"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ink"
+                    android:textSize="13sp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_act_bones"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_pill_act"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="14dp"
+                    android:text="🦴 3D骨骼"
+                    android:textAllCaps="false"
+                    android:textColor="@color/cyan"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Primary Launch Buttons -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_toggle_floating"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/bg_btn_gold"
+            android:text="🐾 开启全局桌面悬浮胖猫"
+            android:textAllCaps="false"
+            android:textColor="#101622"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_set_wallpaper"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_btn_cyan"
+            android:text="🖼️ 设为手机动态壁纸（免悬浮窗权限）"
+            android:textAllCaps="false"
+            android:textColor="@color/cyan"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Appearance Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="🎨 猫咪毛色（6 款定制）"
+                android:textColor="@color/gold"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/coat_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="📏 胖猫体形尺寸（支持特大号）"
+                android:textColor="@color/cyan"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/size_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </LinearLayout>
+
+        <!-- Behavior & Permissions Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="⚙️ 桌面互动设置"
+                android:textColor="@color/ink"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_sound"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="🔊 真实软萌幼猫叫 / 呼噜音效"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_shake"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="💫 摇一摇手机：胖猫自转四脚朝天晕倒"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_roam"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="🐾 悬浮胖猫自己沿着屏幕边散步"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_auto_nap"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="💤 静止 2 秒自动蜷成团冒 zZZ 打盹"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_touch_through"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="🛡️ 完全点击穿透（玩游戏/打字零误触）"
+                android:textColor="@color/ink_soft"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:text="悬浮小猫玩法：单击拍球 · 双击翻滚 · 左右轻揉呼噜冒爱心 · 按住随意拖动\n纯离线本地 3D 引擎 · 零联网零广告 · 赛拉 SYRA 宝藏工具箱"
+            android:textColor="#7C8BA6"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

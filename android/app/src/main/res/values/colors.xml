@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg_deep">#070B14</color>
+    <color name="bg_card">#10182A</color>
+    <color name="cyan">#2BE8F2</color>
+    <color name="gold">#FFE14D</color>
+    <color name="coral">#FF6B57</color>
+    <color name="ink">#F8FAFC</color>
+    <color name="ink_soft">#B8C4D9</color>
+</resources>

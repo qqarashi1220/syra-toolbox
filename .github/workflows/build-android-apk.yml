@@ -1,0 +1,71 @@
+name: Build Android APK (3D Chubby Cat)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'android/**'
+      - '.github/workflows/build-android-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Generate Release Signing Keystore
+        working-directory: android
+        run: |
+          keytool -genkeypair -v \
+            -keystore release.jks \
+            -storetype PKCS12 \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass syra2026cat -keypass syra2026cat \
+            -alias syra_cat \
+            -dname "CN=Syra Toolbox, OU=CatCursor, O=Syra, L=Shanghai, ST=Shanghai, C=CN"
+
+      - name: Build Signed Release APK
+        working-directory: android
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Prepare APK Artifact
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk CatCursor_Android_v1.0.apk
+          ls -lh CatCursor_Android_v1.0.apk
+          sha256sum CatCursor_Android_v1.0.apk
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CatCursor_Android_v1.0
+          path: CatCursor_Android_v1.0.apk
+
+      - name: Publish GitHub Release (android-v1.0.0)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-v1.0.0
+          name: "3D 胖猫安卓桌宠 CatCursor Android v1.0.0"
+          body: |
+            🐾 **3D 胖猫桌面宠物 Android 正式版（赛拉 SYRA 宝藏工具箱）**
+
+            - 支持 **全局桌面悬浮胖猫**（趴在桌面、微信、抖音上层，不挡点击）
+            - 支持 **摇一摇手机四脚朝天晕倒**（头顶 7 颗金色小星星不停旋转）
+            - 支持 **手机动态壁纸模式**（免悬浮窗权限也能养 3D 胖猫）
+            - 内置 **6 款定制毛色**（经典黑猫 / 全黄绿眼金渐层 / 三花 / 粉腮甜心小猫 / 暹罗 / 白猫）+ **5 档体形含特大号** + **3D 彩色骨骼** + **8 条 CC0 真实软萌幼猫音效**
+          files: CatCursor_Android_v1.0.apk
