@@ -56,6 +56,38 @@ window.SYRA_TOOLS = [
       "运行自动隐藏系统白箭头，暂停或关闭 1ms 还原",
       "内置 8 条 CC0 真实幼猫叫/呼噜声，零联网免安装"
     ]
+  },
+  {
+    id: "catcursor-android",
+    number: "#02",
+    featured: false,
+    status: "live",
+    name: "3D 胖猫安卓桌宠 · CatCursor Android",
+    shortName: "3D 胖猫安卓版",
+    subtitle: "把同款 3D 胖乎乎小猫养在安卓手机桌面！支持全局悬浮（趴在微信/抖音上层不挡点击）、摇一摇手机四脚朝天晕倒、动态壁纸与 6 款毛色。",
+    category: "desktop",
+    categoryLabel: "桌面美化",
+    platform: "Android 7.0+",
+    version: "v1.0.0",
+    updatedAt: "2026-12-27",
+    zipSize: "4.72 MB APK",
+    exeSize: "4.72 MB",
+    zipSha256: "19DDC3E17F057F5A84615692059466B0500B90915F464D5CB572E6F598535492",
+    detailUrl: "catcursor.html#android",
+    downloadUrl: "downloads/CatCursor_Android_v1.0.apk",
+    backupDownloadUrl: "https://github.com/qqarashi1220/syra-toolbox/releases/download/android-v1.0.0/CatCursor_Android_v1.0.apk",
+    coverImage: "assets/images/catcursor_cover.jpg",
+    stickers: [
+      { src: "assets/images/hero_black.png", label: "经典黑猫" },
+      { src: "assets/images/hero_golden.png", label: "绿眼金渐层" },
+      { src: "assets/images/hero_sweetie.png", label: "粉腮甜心猫" }
+    ],
+    tags: ["全局悬浮桌宠", "摇一摇晕倒", "动态壁纸双模式", "6色+真实猫叫"],
+    highlights: [
+      "全局悬浮在桌面/微信/抖音上层，支持完全点击穿透防误触",
+      "摇一摇手机触发 3D 小猫自转四脚朝天晕倒 + 7 颗金色小星星",
+      "内置动态壁纸模式，不开悬浮窗权限也能在桌面撸 3D 胖猫"
+    ]
   }
 
   /* ===== 以后上新第 2 款工具时，复制下面模板取消注释即可 =====
